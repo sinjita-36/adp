@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fibonacci</title>
+</head>
+<body style="background-color:pink; text-align:center; font-family:Arial;">
+
+<h2>Fibonacci Series (100 Terms)</h2>
+<button onclick="generate()">Generate</button>
+
+<p id="output"></p>
+
+<script>
+function generate() {
+    let a = 0, b = 1;
+    let result = "";
+
+    for (let i = 1; i <= 100; i++) {
+        result += a + " ";
+        let next = a + b;
+        a = b;
+        b = next;
+    }
+
+    document.getElementById("output").innerText = result;
+    console.log(result);
+}
+</script>
+
+</body>
+</html>
